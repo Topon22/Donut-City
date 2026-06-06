@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "Feature\tWhat It Means For You\n🍩 Freshly Made Daily\tEvery donut is made from scratch each morning\n🏠 Neighborhood Roots\tA trusted local staple on N Tustin Ave\n☕ Full Beverage Menu\tCoffee, lattes, juices & more\n🍩 Diverse Donut Selection\tClassics, seasonal specials & unique flavors\n🤗 Welcoming Atmosphere\tFriendly service, familiar faces, warm vibes\n🥞 Breakfast Options\tMore than donuts — full morning fare\n❤️ Community First\tProudly serving Santa Ana since day one\n\n🗺️ Visit Us Section\nSection Title: Come Find Us — We're Right in the Heart of Santa Ana\n\nWe'd love to see you! Whether it's your first visit or your five-hundredth, a warm welcome always awaits at Donut City.\n\n• 📍 Address: 2156 N Tustin Ave, Santa Ana, CA 92705\n• 📞 Phone: (714) 542-5633\n• ⏰ Hours: Open early morning — because your day deserves the best start!\n\n📢 CTA Banner\n\n\"Life is short — eat the donut.\" 🍩 Come visit us at 2156 N Tustin Ave, Santa Ana, or give us a call at (714) 542-5633. We can't wait to serve you!\n\n💬 Testimonials Section (Suggested Placeholder Copy)\nSection Title: What Our Neighbors Are Saying\n\n• ⭐⭐⭐⭐⭐ \"Best donuts in Santa Ana, hands down. The glazed are out of this world fresh every morning!\" — A Happy Neighbor\n• ⭐⭐⭐⭐⭐ \"This is my Sunday morning ritual. Coffee and a maple bar from Donut City — nothing better.\" — Local Regular\n• ⭐⭐⭐⭐⭐ \"The staff is so friendly and the donuts are always hot and fresh. A true neighborhood gem!\" — Santa Ana Community Member",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1780775844,
+  "id": "202606070357159c4e4f7a333441bc",
+  "model": "glm-4.6v",
+  "object": "chat.completion",
+  "request_id": "202606070357159c4e4f7a333441bc",
+  "usage": {
+    "completion_tokens": 430,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 4886,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    },
+    "total_tokens": 5316
+  }
+}

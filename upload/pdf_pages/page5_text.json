@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "Footer Content\nDonut City Your Neighborhood Donut Shop Since Day One\n• 📍 2156 N Tustin Ave, Santa Ana, CA 92705\n• 📞 (714) 542-5633\n• 🍩 Freshly Made Donuts | ☕ Coffee | 🥐 Pastries | 🥣 Breakfast\n\nProudly serving the Santa Ana community — one fresh donut at a time. 🧡\n\n💡 Designer's Note: This content suite is structured modularly — each section (Hero, About, Menu, Features, Visit Us, Testimonials, Footer) maps directly to a distinct webpage section or component, making it plug-and-play ready for your website layout. Fonts, color palettes, and imagery should reflect warm, bakery-inspired tones — think golden yellows, warm whites, and rich chocolates — to visually reinforce the brand identity. 🎨",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1780775858,
+  "id": "202606070357311b977c95f8f94afc",
+  "model": "glm-4.6v",
+  "object": "chat.completion",
+  "request_id": "202606070357311b977c95f8f94afc",
+  "usage": {
+    "completion_tokens": 192,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 4887,
+    "prompt_tokens_details": {
+      "cached_tokens": 6
+    },
+    "total_tokens": 5079
+  }
+}

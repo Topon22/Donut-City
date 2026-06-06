@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "We wake up early so you don't have to. Each morning, our donuts are crafted from scratch — golden, fluffy, and ready to make your day a little sweeter. From the very first batch to the last, every donut that leaves our kitchen is made with the same love and dedication that has kept our neighbors coming back, day after day.\n\nWe're not just a stop on your commute — we're part of your routine, your weekends, your memories. Welcome to the family. Welcome to Donut City. 🍩\n\n🍽️ Menu Highlights Section\nSection Title: Fresh From Our Kitchen — Made With Love\n\nEverything on our menu is crafted fresh daily, because you deserve nothing less.\n\n🍩 Signature Donuts\n\nIndulge in our diverse selection of freshly made donuts, baked to golden perfection every single morning. There's something for every craving and every occasion:\n\n- 🍩 Classic Glazed — The timeless original. Light, airy, and perfectly sweet with a silky glaze that melts on your tongue.\n- 🍓 Strawberry Frosted — Vibrant pink frosting topped with rainbow sprinkles — a fan favorite for all ages.\n- 🍫 Chocolate Lover's Dream — Rich chocolate frosting layered over a fluffy, cloud-soft base. Pure indulgence.\n- 🍁 Maple Bar — A generously sized rectangular donut draped in smooth maple glaze — a true morning staple.\n- 🍩 Old-Fashioned Cake Donut — Dense, satisfying, and beautifully cracked on the outside with a soft crumb within.\n- 🌀 Cinnamon Twist — Braided, fried to a perfect golden crisp, and rolled in sweet cinnamon sugar.\n- 🍒 Jelly-Filled — Pillow soft on the outside with a burst of sweet fruit filling in every bite.\n- 🍪 Glazed Crullers — Delicately ridged and irresistibly light — crispy edges meet soft centers.\n- 🎉 Seasonal & Specialty Donuts — Ask us about our rotating daily specials. Something new to look forward to, every day!\n\n🥐 Pastries & Baked Goods",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1780775867,
+  "id": "20260607035739e19c700193ed40d8",
+  "model": "glm-4.6v",
+  "object": "chat.completion",
+  "request_id": "20260607035739e19c700193ed40d8",
+  "usage": {
+    "completion_tokens": 434,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 4889,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    },
+    "total_tokens": 5323
+  }
+}

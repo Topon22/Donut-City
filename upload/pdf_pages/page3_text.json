@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "Beyond donuts, our assortment of pastries offers warm, bakery-fresh options to complement your morning:\n\n- Butter Croissants — Flaky, golden layers with a rich, buttery finish.\n- Bear Claws — Flaky pastry filled with almond cream and topped with crunchy sliced almonds.\n- Cinnamon Rolls — Soft, swirled rolls drenched in warm glaze — comfort in every bite.\n- Muffins — Classic blueberry, chocolate chip, and more, baked fresh every morning.\n- Danish Pastries — Delicate, fruit-topped pastries with a perfectly crisp finish.\n\n🍩 Coffee & Beverages\n\nPair your donut with one of our freshly brewed coffees and beverages, because every great donut deserves a great cup:\n\n- ☕ Classic Drip Coffee — Bold, smooth, and always fresh-brewed. Regular or decaf available.\n- ☕ Café Latte — Espresso meets steamed milk for a velvety, satisfying sip.\n- ❄️ Iced Coffee — Cool, refreshing, and perfectly caffeinated for warm California mornings.\n- 🍫 Hot Chocolate — Rich and creamy — a favorite for the little ones (and the young at heart!).\n- 🥤 Juices & Cold Drinks — Orange juice, apple juice, and assorted beverages to round out your order.\n\n🔍 Breakfast Items\n\nStart your morning right with our hearty breakfast items — simple, satisfying, and made to fuel your day:\n\n- Breakfast Sandwiches — Egg, cheese, and your choice of filling on a freshly toasted roll.\n- Bagels with Cream Cheese — Toasted to perfection and generously spread.\n- Hash Browns — Crispy golden edges, soft inside — the perfect morning side.\n- Breakfast Combos — Pick your donut + coffee + breakfast item for an unbeatable morning deal.\n\n⭐ Why Donut City? — Feature Highlights\n\nA quick glance at what makes us Santa Ana's favorite morning destination.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1780775851,
+  "id": "20260607035724388605a9f8564daa",
+  "model": "glm-4.6v",
+  "object": "chat.completion",
+  "request_id": "20260607035724388605a9f8564daa",
+  "usage": {
+    "completion_tokens": 400,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 4889,
+    "prompt_tokens_details": {
+      "cached_tokens": 7
+    },
+    "total_tokens": 5289
+  }
+}

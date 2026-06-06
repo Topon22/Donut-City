@@ -1,0 +1,74 @@
+[
+  {
+    "url": "https://www.youtube.com/watch?v=ywBHtTSiluQ",
+    "name": "Creating Parallax with Scroll Speed in Framer (Animation Lesson 9)",
+    "snippet": "Parallax scrolling adds instant depth to any website by making elements move at different speeds. In this tutorial, you'll discover how ...\nIn this lesson we'll use Framer's scroll speed effect to layer elements that move at different speeds as the visitor scrolls.",
+    "host_name": "www.youtube.com",
+    "rank": 0,
+    "date": "Sep 9, 2025",
+    "favicon": ""
+  },
+  {
+    "url": "https://motion.dev/docs/react-scroll-animations",
+    "name": "React scroll animation | scroll-linked & parallax - Motion.dev",
+    "snippet": "This guide covers scroll-linked animations, scroll-triggered animations, parallax, horizontal scrolling, and more. All with live examples and copy-paste code.\nLearn how to create scroll animations in React with Motion. This guide covers scroll-linked animations, scroll-triggered animations, parallax, ...",
+    "host_name": "motion.dev",
+    "rank": 1,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.reddit.com/r/Frontend/comments/1fqw03d/parallax_animation",
+    "name": "Parallax animation : r/Frontend - Reddit",
+    "snippet": "I'm currently planning to dev a page which contains parallax scroll animation, that landscape type with back, middle and foreground.",
+    "host_name": "www.reddit.com",
+    "rank": 2,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://framer.university/blog/10-scroll-animations-to-make-your-website-stand-out",
+    "name": "10 Scroll Animations to Make Your Website Stand Out",
+    "snippet": "This list is packed with super handy resources for Framer. Whether it's adding a cool zoom scroll or getting creative with sticky frames, these are easy to use.",
+    "host_name": "framer.university",
+    "rank": 3,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=E5NK61vO_sg",
+    "name": "Build Smooth Scrolling Parallax Effects with React & Framer Motion",
+    "snippet": "Animated UI components for React, Tailwind CSS, Framer Motion & More ✨ https://www.hover.dev Today we'll learn how to add smooth scrolling ...",
+    "host_name": "www.youtube.com",
+    "rank": 4,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.framer.com/blog/parallax-scrolling-examples",
+    "name": "10 parallax scrolling examples to inspire your web design - Framer",
+    "snippet": "Framer's built-in tools let you create a parallax effect directly on the canvas of your website without having to code. Each layer—including ...\nFramer's built-in tools let you create a parallax effect directly on the canvas of your website without having to code. Each layer—including ...",
+    "host_name": "www.framer.com",
+    "rank": 5,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.tiktok.com/@emilidesigns/video/7517320937205763350",
+    "name": "Build Apple's Scroll Animation in Framer Workshop - TikTok",
+    "snippet": "Keywords: Apple scroll animation tutorial Framer Workshop, web design scroll effects, Framer animation techniques, website builder animation ...\nLearn to create Apple's iconic scroll animation using Framer Workshop. Perfect for web designers and developers!",
+    "host_name": "www.tiktok.com",
+    "rank": 6,
+    "date": "Jul 11, 2025",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.instagram.com/reel/DMx1KhUoIXS",
+    "name": "This website is going viral for its super cool scrolling effects Here's",
+    "snippet": "... Framer effects, no-code animation, web design, design tools ) ... Second, install Framer Motion for animations. Go to the URL, copy ...",
+    "host_name": "www.instagram.com",
+    "rank": 7,
+    "date": "",
+    "favicon": ""
+  }
+]

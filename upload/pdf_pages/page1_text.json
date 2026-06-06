@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "Donut City — Complete Website Content Suite\n\nCrafted with warmth, tradition, and freshness — every single day.\n\n🏠 Hero Section (Homepage)\nHeadline\n\"Where Every Morning Tastes Like Home.\"\n\nSub-Headline\nSanta Ana's beloved neighborhood donut shop — freshly made, always welcoming.\n\nHero Description\nStep into Donut City — a cherished cornerstone of the Santa Ana community, nestled on N Tustin Avenue. From the moment you walk through our doors, the warm aroma of freshly made donuts wraps around you like an old friend. Whether you're grabbing your morning coffee, treating the family, or simply satisfying a craving, Donut City is your go-to destination for classic comfort, one delicious bite at a time.\n\n📍 Hero CTA Buttons\n- \"Visit Us Today\" → (links to map/location)\n- \"Explore Our Menu\" → (links to menu section)\n\n❤️ About Us Section\nSection Title: More Than a Donut Shop — We're a Neighborhood Tradition\n\nAt Donut City, we believe the best things in life are simple: a perfectly glazed donut, a hot cup of coffee, and a place where everybody knows your name.\n\nLocated at 2156 N Tustin Ave, Santa Ana, CA 92705, we've been proud to serve our local community with the kind of care and quality that only a true neighborhood shop can offer. Our roots run deep here in Santa Ana, and every item we make reflects our commitment to freshness, flavor, and family.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1780775827,
+  "id": "20260607035700176fb16c16a5425a",
+  "model": "glm-4.6v",
+  "object": "chat.completion",
+  "request_id": "20260607035700176fb16c16a5425a",
+  "usage": {
+    "completion_tokens": 314,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 4885,
+    "prompt_tokens_details": {
+      "cached_tokens": 7
+    },
+    "total_tokens": 5199
+  }
+}

@@ -52,3 +52,13 @@ prompt
 server.log
 # Skills directory
 /skills/
+# Research & temp files
+research*.json
+*.json.bak
+
+# DB
+/db/*.db
+/db/*.db-journal
+
+# Mini services
+/mini-services/
